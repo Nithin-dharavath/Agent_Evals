@@ -24,7 +24,7 @@ jobs:
         run: uv run pytest -v --junitxml=artifacts_path/report.xml
 
       - name: Uplaod artifacts
-        if: with()
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: test-report
